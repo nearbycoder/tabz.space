@@ -3,6 +3,7 @@ import {
 	ArrowRight,
 	Bot,
 	Check,
+	Coffee,
 	Command,
 	Lock,
 	MonitorSmartphone,
@@ -529,6 +530,15 @@ export function Landing() {
 						rel="noreferrer"
 					>
 						GitHub
+					</a>
+					<a
+						href="https://buymeacoffee.com/nearbycoder"
+						className="inline-flex items-center gap-1.5 hover:text-ink"
+						target="_blank"
+						rel="noreferrer"
+					>
+						<Coffee className="size-3.5" aria-hidden="true" />
+						Buy me a coffee
 					</a>
 				</nav>
 			</footer>
