@@ -516,7 +516,7 @@ export function Landing() {
 			</main>
 			<footer className="relative mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 pt-8 pb-[max(2rem,env(safe-area-inset-bottom))] text-sm text-muted">
 				<Logo className="text-sm" />
-				<nav className="flex gap-5">
+				<nav className="flex flex-wrap gap-x-5 gap-y-2">
 					<Link to="/sign-in" className="hover:text-ink">
 						Sign in
 					</Link>
