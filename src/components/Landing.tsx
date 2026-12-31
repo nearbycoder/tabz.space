@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { cn } from "#/lib/cn";
+import { useCountedPage } from "#/lib/visits";
 import { Logo } from "./Logo";
 
 /*
@@ -234,6 +235,7 @@ const more = [
 ];
 
 export function Landing() {
+	useCountedPage();
 	return (
 		<div className="relative min-h-dvh overflow-hidden">
 			<div

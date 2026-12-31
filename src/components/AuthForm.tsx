@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Loader2 } from "lucide-react";
 import { type FormEvent, useState } from "react";
 import { authClient } from "#/lib/auth-client";
+import { useCountedPage } from "#/lib/visits";
 import { Logo } from "./Logo";
 
 type Props = {
@@ -26,6 +27,7 @@ const safeRedirect = (to?: string) => {
 };
 
 export function AuthForm({ mode, providers, redirectTo, search }: Props) {
+	useCountedPage();
 	const [pending, setPending] = useState(false);
 	const [error, setError] = useState<string | null>(null);
 	const destination = safeRedirect(redirectTo);
